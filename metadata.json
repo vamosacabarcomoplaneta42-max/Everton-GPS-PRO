@@ -1,0 +1,6 @@
+{
+  "name": "Everton GPS - Multi-Frota",
+  "description": "Plataforma corporativa e familiar de rastreamento GPS em tempo real, telemetria avançada, rotas com recálculo, rádio estilo Zello e alerta SOS.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
